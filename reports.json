@@ -13,8 +13,35 @@
     "markdown": "reports/sc.02a.1-r1.md",
     "html": "reports/sc.02a.1-r1.html"
   },
-  "latest_infrastructure": null,
+  "latest_infrastructure": {
+    "task": "INFRA.01",
+    "title": "INFRA.01 — Отчётность StreamClips AI на GitHub Pages",
+    "kind": "infrastructure",
+    "date": "2026-12-12T21:13:00+05:00",
+    "phase": "SC.02A",
+    "acceptance": "PASS",
+    "owner_approval": "no",
+    "author": "Codex",
+    "digest": "6b8d85dc9554afc73859e1b8cc4df5895e5445ff51d5eec5bd01bf057fb9ce53",
+    "revision": 1,
+    "markdown": "reports/infra.01-r1.md",
+    "html": "reports/infra.01-r1.html"
+  },
   "reports": [
+    {
+      "task": "INFRA.01",
+      "title": "INFRA.01 — Отчётность StreamClips AI на GitHub Pages",
+      "kind": "infrastructure",
+      "date": "2026-12-12T21:13:00+05:00",
+      "phase": "SC.02A",
+      "acceptance": "PASS",
+      "owner_approval": "no",
+      "author": "Codex",
+      "digest": "6b8d85dc9554afc73859e1b8cc4df5895e5445ff51d5eec5bd01bf057fb9ce53",
+      "revision": 1,
+      "markdown": "reports/infra.01-r1.md",
+      "html": "reports/infra.01-r1.html"
+    },
     {
       "task": "SC.02A.1",
       "title": "SC.02A.1 · Отбор источников и шесть пробных монтажей",
