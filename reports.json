@@ -1,17 +1,17 @@
 {
   "latest_development": {
-    "task": "SC.02A.1",
-    "title": "SC.02A.1 · Отбор источников и шесть пробных монтажей",
+    "task": "SC.02A.2",
+    "title": "SC.02A.2 — Проверка свежих стримерских эпизодов для первой пары",
     "kind": "development",
-    "date": "2026-12-12",
+    "date": "2026-12-13T01:28:28+05:00",
     "phase": "SC.02A",
     "acceptance": "PARTIAL",
     "owner_approval": "yes",
     "author": "Codex",
-    "digest": "0da3aeefe3d36a8396fcfb25230baeac33c0e8530a9a297535f955eb4e52adfc",
+    "digest": "6c38c0fe0859449359791213b2cffe151df9e5622bf3c2721dd29cd0910c4a01",
     "revision": 1,
-    "markdown": "reports/sc.02a.1-r1.md",
-    "html": "reports/sc.02a.1-r1.html"
+    "markdown": "reports/sc.02a.2-r1.md",
+    "html": "reports/sc.02a.2-r1.html"
   },
   "latest_infrastructure": {
     "task": "INFRA.01",
@@ -28,6 +28,20 @@
     "html": "reports/infra.01-r1.html"
   },
   "reports": [
+    {
+      "task": "SC.02A.2",
+      "title": "SC.02A.2 — Проверка свежих стримерских эпизодов для первой пары",
+      "kind": "development",
+      "date": "2026-12-13T01:28:28+05:00",
+      "phase": "SC.02A",
+      "acceptance": "PARTIAL",
+      "owner_approval": "yes",
+      "author": "Codex",
+      "digest": "6c38c0fe0859449359791213b2cffe151df9e5622bf3c2721dd29cd0910c4a01",
+      "revision": 1,
+      "markdown": "reports/sc.02a.2-r1.md",
+      "html": "reports/sc.02a.2-r1.html"
+    },
     {
       "task": "INFRA.01",
       "title": "INFRA.01 — Отчётность StreamClips AI на GitHub Pages",
