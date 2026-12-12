@@ -1,0 +1,89 @@
+{
+  "latest_development": {
+    "task": "SC.02A.1",
+    "title": "SC.02A.1 · Отбор источников и шесть пробных монтажей",
+    "kind": "development",
+    "date": "2026-12-12",
+    "phase": "SC.02A",
+    "acceptance": "PARTIAL",
+    "owner_approval": "yes",
+    "author": "Codex",
+    "digest": "0da3aeefe3d36a8396fcfb25230baeac33c0e8530a9a297535f955eb4e52adfc",
+    "revision": 1,
+    "markdown": "reports/sc.02a.1-r1.md",
+    "html": "reports/sc.02a.1-r1.html"
+  },
+  "latest_infrastructure": null,
+  "reports": [
+    {
+      "task": "SC.02A.1",
+      "title": "SC.02A.1 · Отбор источников и шесть пробных монтажей",
+      "kind": "development",
+      "date": "2026-12-12",
+      "phase": "SC.02A",
+      "acceptance": "PARTIAL",
+      "owner_approval": "yes",
+      "author": "Codex",
+      "digest": "0da3aeefe3d36a8396fcfb25230baeac33c0e8530a9a297535f955eb4e52adfc",
+      "revision": 1,
+      "markdown": "reports/sc.02a.1-r1.md",
+      "html": "reports/sc.02a.1-r1.html"
+    },
+    {
+      "task": "SC.02A",
+      "title": "SC.02A · Установка навыка и проверка готовности к слепому сравнению",
+      "kind": "development",
+      "date": "2026-12-12",
+      "phase": "SC.02A",
+      "acceptance": "PARTIAL",
+      "owner_approval": "yes",
+      "author": "Codex",
+      "digest": "841d6b2507d96a6022ac03288c16105c89ed01197b472413d777f27e867c87ad",
+      "revision": 1,
+      "markdown": "reports/sc.02a-r1.md",
+      "html": "reports/sc.02a-r1.html"
+    },
+    {
+      "task": "SC.01.TWITCH",
+      "title": "SC.01.TWITCH · Исследование Twitch и поиска каналов",
+      "kind": "research",
+      "date": "2026-12-12",
+      "phase": "SC.01",
+      "acceptance": "PASS",
+      "owner_approval": "no",
+      "author": "Codex, независимая исследовательская работа в SC.01",
+      "digest": "4f9fb80624de8f782e70d26d9675469fc3bbaff6ded56ad2b4ffb640e42bc385",
+      "revision": 1,
+      "markdown": "reports/sc.01.twitch-r1.md",
+      "html": "reports/sc.01.twitch-r1.html"
+    },
+    {
+      "task": "SC.01.STACK",
+      "title": "SC.01.STACK · Сравнение бесплатных технологий",
+      "kind": "research",
+      "date": "2026-12-12",
+      "phase": "SC.01",
+      "acceptance": "PASS",
+      "owner_approval": "no",
+      "author": "Codex, техническое приложение",
+      "digest": "a33b35c530b58c55eceaade6e3287e9bf394ef4510425556ff87f07ec3310d14",
+      "revision": 1,
+      "markdown": "reports/sc.01.stack-r1.md",
+      "html": "reports/sc.01.stack-r1.html"
+    },
+    {
+      "task": "SC.01",
+      "title": "SC.01 — исследование и архитектура StreamClips AI",
+      "kind": "development",
+      "date": "2026-12-12",
+      "phase": "SC.01",
+      "acceptance": "PASS",
+      "owner_approval": "yes",
+      "author": "Codex",
+      "digest": "81e7f8600869bb3dc8af55948ec6851bd8c3897bc945fe9786cdf548c57e352c",
+      "revision": 1,
+      "markdown": "reports/sc.01-r1.md",
+      "html": "reports/sc.01-r1.html"
+    }
+  ]
+}
