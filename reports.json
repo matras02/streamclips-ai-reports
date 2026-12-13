@@ -1,17 +1,17 @@
 {
   "latest_development": {
-    "task": "SC.02A.5",
-    "title": "SC.02A.5 — Проверка выделенного аудиоаналитика",
+    "task": "SC.02A.5A",
+    "title": "SC.02A.5A — Диагностика фонового звука Twitch",
     "kind": "development",
-    "date": "2026-12-13T14:02:00+05:00",
+    "date": "2026-12-13T14:12:00+05:00",
     "phase": "SC.02A",
     "acceptance": "PARTIAL",
     "owner_approval": "yes",
     "author": "Codex",
-    "digest": "575e68c2391d97da18f1385ea70d9cc5ef1bfb725fa0fa27a4e9f07da52e4f85",
+    "digest": "cbe99c1d569e3fabe220703ffe1a2dfb037edc13102cc8e03d4ffe9bb1cf585f",
     "revision": 1,
-    "markdown": "reports/sc.02a.5-r1.md",
-    "html": "reports/sc.02a.5-r1.html"
+    "markdown": "reports/sc.02a.5a-r1.md",
+    "html": "reports/sc.02a.5a-r1.html"
   },
   "latest_infrastructure": {
     "task": "INFRA.01",
@@ -28,6 +28,20 @@
     "html": "reports/infra.01-r1.html"
   },
   "reports": [
+    {
+      "task": "SC.02A.5A",
+      "title": "SC.02A.5A — Диагностика фонового звука Twitch",
+      "kind": "development",
+      "date": "2026-12-13T14:12:00+05:00",
+      "phase": "SC.02A",
+      "acceptance": "PARTIAL",
+      "owner_approval": "yes",
+      "author": "Codex",
+      "digest": "cbe99c1d569e3fabe220703ffe1a2dfb037edc13102cc8e03d4ffe9bb1cf585f",
+      "revision": 1,
+      "markdown": "reports/sc.02a.5a-r1.md",
+      "html": "reports/sc.02a.5a-r1.html"
+    },
     {
       "task": "SC.02A.5",
       "title": "SC.02A.5 — Проверка выделенного аудиоаналитика",
