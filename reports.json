@@ -1,17 +1,17 @@
 {
   "latest_development": {
-    "task": "SC.02A.6",
-    "title": "SC.02A.6 — Отбор первого хайлайта Avice",
+    "task": "SC.02A.7",
+    "title": "SC.02A.7 — Первый практический монтажный тест Avice",
     "kind": "development",
-    "date": "2026-12-13T14:41:31+05:00",
+    "date": "2026-12-13T14:44:48+05:00",
     "phase": "SC.02A",
     "acceptance": "PARTIAL",
     "owner_approval": "yes",
     "author": "Codex",
-    "digest": "d956d8fda079f551d61f9dd71dbd666b2210850607fb475ab3895dd5535ae05c",
+    "digest": "3b5a99b0dae525af2ea3bd28cf28790bb1f71e4a4f628b2a623acdcf72fb9c2f",
     "revision": 1,
-    "markdown": "reports/sc.02a.6-r1.md",
-    "html": "reports/sc.02a.6-r1.html"
+    "markdown": "reports/sc.02a.7-r1.md",
+    "html": "reports/sc.02a.7-r1.html"
   },
   "latest_infrastructure": {
     "task": "INFRA.01",
@@ -28,6 +28,20 @@
     "html": "reports/infra.01-r1.html"
   },
   "reports": [
+    {
+      "task": "SC.02A.7",
+      "title": "SC.02A.7 — Первый практический монтажный тест Avice",
+      "kind": "development",
+      "date": "2026-12-13T14:44:48+05:00",
+      "phase": "SC.02A",
+      "acceptance": "PARTIAL",
+      "owner_approval": "yes",
+      "author": "Codex",
+      "digest": "3b5a99b0dae525af2ea3bd28cf28790bb1f71e4a4f628b2a623acdcf72fb9c2f",
+      "revision": 1,
+      "markdown": "reports/sc.02a.7-r1.md",
+      "html": "reports/sc.02a.7-r1.html"
+    },
     {
       "task": "SC.02A.6",
       "title": "SC.02A.6 — Отбор первого хайлайта Avice",
