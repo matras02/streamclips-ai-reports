@@ -1,17 +1,17 @@
 {
   "latest_development": {
     "task": "SC.02A.7",
-    "title": "SC.02A.7 — Первый практический монтажный тест Avice",
+    "title": "SC.02A.7 — Avice «БРАТ»",
     "kind": "development",
-    "date": "2026-12-13T14:44:48+05:00",
+    "date": "2026-12-13T20:10:41+05:00",
     "phase": "SC.02A",
-    "acceptance": "PARTIAL",
+    "acceptance": "PASS",
     "owner_approval": "yes",
     "author": "Codex",
-    "digest": "3b5a99b0dae525af2ea3bd28cf28790bb1f71e4a4f628b2a623acdcf72fb9c2f",
-    "revision": 1,
-    "markdown": "reports/sc.02a.7-r1.md",
-    "html": "reports/sc.02a.7-r1.html"
+    "digest": "f7002b780313736ff77f517c1b307c2e2d7935ed6d4f4a2d477be0c1cfdc7b9c",
+    "revision": 2,
+    "markdown": "reports/sc.02a.7-r2.md",
+    "html": "reports/sc.02a.7-r2.html"
   },
   "latest_infrastructure": {
     "task": "INFRA.01",
@@ -28,6 +28,20 @@
     "html": "reports/infra.01-r1.html"
   },
   "reports": [
+    {
+      "task": "SC.02A.7",
+      "title": "SC.02A.7 — Avice «БРАТ»",
+      "kind": "development",
+      "date": "2026-12-13T20:10:41+05:00",
+      "phase": "SC.02A",
+      "acceptance": "PASS",
+      "owner_approval": "yes",
+      "author": "Codex",
+      "digest": "f7002b780313736ff77f517c1b307c2e2d7935ed6d4f4a2d477be0c1cfdc7b9c",
+      "revision": 2,
+      "markdown": "reports/sc.02a.7-r2.md",
+      "html": "reports/sc.02a.7-r2.html"
+    },
     {
       "task": "SC.02A.7",
       "title": "SC.02A.7 — Первый практический монтажный тест Avice",
