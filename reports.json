@@ -1,17 +1,17 @@
 {
   "latest_development": {
-    "task": "SC.02A.5B",
-    "title": "SC.02A.5B — Изолированный звук и первый хайлайт",
+    "task": "SC.02A.5C",
+    "title": "SC.02A.5C — Изоляция звука Avice и отбор первого хайлайта",
     "kind": "development",
-    "date": "2026-12-13T14:23:41+05:00",
+    "date": "2026-12-13T14:33:11+05:00",
     "phase": "SC.02A",
     "acceptance": "PARTIAL",
     "owner_approval": "yes",
     "author": "Codex",
-    "digest": "6afa4c122e07501e4eca9a0a98b5a0ef10f6860d85eafcf72a1180f85f930739",
+    "digest": "dde83105d9561391aeed8566b4b1dc34e4fe32ac2e7665867a5b6fa20e8277d2",
     "revision": 1,
-    "markdown": "reports/sc.02a.5b-r1.md",
-    "html": "reports/sc.02a.5b-r1.html"
+    "markdown": "reports/sc.02a.5c-r1.md",
+    "html": "reports/sc.02a.5c-r1.html"
   },
   "latest_infrastructure": {
     "task": "INFRA.01",
@@ -28,6 +28,20 @@
     "html": "reports/infra.01-r1.html"
   },
   "reports": [
+    {
+      "task": "SC.02A.5C",
+      "title": "SC.02A.5C — Изоляция звука Avice и отбор первого хайлайта",
+      "kind": "development",
+      "date": "2026-12-13T14:33:11+05:00",
+      "phase": "SC.02A",
+      "acceptance": "PARTIAL",
+      "owner_approval": "yes",
+      "author": "Codex",
+      "digest": "dde83105d9561391aeed8566b4b1dc34e4fe32ac2e7665867a5b6fa20e8277d2",
+      "revision": 1,
+      "markdown": "reports/sc.02a.5c-r1.md",
+      "html": "reports/sc.02a.5c-r1.html"
+    },
     {
       "task": "SC.02A.5B",
       "title": "SC.02A.5B — Изолированный звук и первый хайлайт",
