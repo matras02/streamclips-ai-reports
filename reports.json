@@ -1,17 +1,17 @@
 {
   "latest_development": {
-    "task": "SC.02A.4",
-    "title": "SC.02A.4 — Отбор развлекательного эпизода Avice",
+    "task": "SC.02A.5",
+    "title": "SC.02A.5 — Проверка выделенного аудиоаналитика",
     "kind": "development",
-    "date": "2026-12-13T13:53:34+05:00",
+    "date": "2026-12-13T14:02:00+05:00",
     "phase": "SC.02A",
     "acceptance": "PARTIAL",
     "owner_approval": "yes",
     "author": "Codex",
-    "digest": "84c6641958c0d1b6d31a79c995d47330b6f3164ccfc5a5d735e4ea2a1a999ad7",
+    "digest": "575e68c2391d97da18f1385ea70d9cc5ef1bfb725fa0fa27a4e9f07da52e4f85",
     "revision": 1,
-    "markdown": "reports/sc.02a.4-r1.md",
-    "html": "reports/sc.02a.4-r1.html"
+    "markdown": "reports/sc.02a.5-r1.md",
+    "html": "reports/sc.02a.5-r1.html"
   },
   "latest_infrastructure": {
     "task": "INFRA.01",
@@ -28,6 +28,20 @@
     "html": "reports/infra.01-r1.html"
   },
   "reports": [
+    {
+      "task": "SC.02A.5",
+      "title": "SC.02A.5 — Проверка выделенного аудиоаналитика",
+      "kind": "development",
+      "date": "2026-12-13T14:02:00+05:00",
+      "phase": "SC.02A",
+      "acceptance": "PARTIAL",
+      "owner_approval": "yes",
+      "author": "Codex",
+      "digest": "575e68c2391d97da18f1385ea70d9cc5ef1bfb725fa0fa27a4e9f07da52e4f85",
+      "revision": 1,
+      "markdown": "reports/sc.02a.5-r1.md",
+      "html": "reports/sc.02a.5-r1.html"
+    },
     {
       "task": "SC.02A.4",
       "title": "SC.02A.4 — Отбор развлекательного эпизода Avice",
