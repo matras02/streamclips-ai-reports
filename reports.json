@@ -1,17 +1,17 @@
 {
   "latest_development": {
-    "task": "SC.02A.2",
-    "title": "SC.02A.2 — Проверка свежих стримерских эпизодов для первой пары",
+    "task": "SC.02A.3",
+    "title": "SC.02A.3 — Защита базы Avice на Twitch",
     "kind": "development",
-    "date": "2026-12-13T01:28:28+05:00",
+    "date": "2026-12-13T13:42:54+05:00",
     "phase": "SC.02A",
     "acceptance": "PARTIAL",
     "owner_approval": "yes",
     "author": "Codex",
-    "digest": "6c38c0fe0859449359791213b2cffe151df9e5622bf3c2721dd29cd0910c4a01",
+    "digest": "67ee9e15717ea826359fc24430c7aae6d8d3eeb58c74fbda718f97d67009e647",
     "revision": 1,
-    "markdown": "reports/sc.02a.2-r1.md",
-    "html": "reports/sc.02a.2-r1.html"
+    "markdown": "reports/sc.02a.3-r1.md",
+    "html": "reports/sc.02a.3-r1.html"
   },
   "latest_infrastructure": {
     "task": "INFRA.01",
@@ -28,6 +28,20 @@
     "html": "reports/infra.01-r1.html"
   },
   "reports": [
+    {
+      "task": "SC.02A.3",
+      "title": "SC.02A.3 — Защита базы Avice на Twitch",
+      "kind": "development",
+      "date": "2026-12-13T13:42:54+05:00",
+      "phase": "SC.02A",
+      "acceptance": "PARTIAL",
+      "owner_approval": "yes",
+      "author": "Codex",
+      "digest": "67ee9e15717ea826359fc24430c7aae6d8d3eeb58c74fbda718f97d67009e647",
+      "revision": 1,
+      "markdown": "reports/sc.02a.3-r1.md",
+      "html": "reports/sc.02a.3-r1.html"
+    },
     {
       "task": "SC.02A.2",
       "title": "SC.02A.2 — Проверка свежих стримерских эпизодов для первой пары",
